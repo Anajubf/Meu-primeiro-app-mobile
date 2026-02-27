@@ -61,4 +61,53 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     paddingHorizontal: 10,
   },
+
+  dividirConteiner: {
+    flexDirection: 'row',
+    allignItems: 'center',
+    width: '80%',
+    marginVertical: 25,
+  },
+  line: {
+    flex: 1,
+    height: 1,
+    backgroundColor: '#CCC',
+  },
+  dividirText: {
+    marginHorizontal: 10,
+    color: 'gray',
+  },
+  socialRow: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    gap: 20,
+    marginBottom: 30,
+  },
+  socialButton: {
+    width: 50,
+    height: 50,
+    borderRaduis: 12,
+    borderWidth: 1,
+    borderColor: '#f0faff',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  buttonMain: {
+    backgroundColor: '#00ADEF',
+    width: '88%',
+    height: 55,
+    borderRadius: 30,
+    justifyContent: 'center',
+    alignItems: 'center',
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOffSet: {width: 0, height: 2},
+    shadowOpacity: 0.2,
+    shadowRadius: 4,
+  },
+  buttonMainText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
 });
